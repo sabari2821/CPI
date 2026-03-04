@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MT_BOOK_FLAT>
+	<row>
+		<CatID>C1</CatID>
+		<CatName>Parenting</CatName>
+		<BookID>B1</BookID>
+		<BookName>Simplicity Parenting</BookName>
+	</row>
+	<row>
+		<CatID>C1</CatID>
+		<CatName>Parenting</CatName>
+		<BookID>B2</BookID>
+		<BookName>Parenting with Love</BookName>
+	</row>
+	<row>
+		<CatID>C1</CatID>
+		<CatName>Parenting</CatName>
+		<BookID>B3</BookID>
+		<BookName>Happy Parenting</BookName>
+	</row>
+	<row>
+		<CatID>C2</CatID>
+		<CatName>Computers</CatName>
+		<BookID>B4</BookID>
+		<BookName>Learning Programming</BookName>
+	</row>
+	<row>
+		<CatID>C3</CatID>
+		<CatName>Health</CatName>
+		<BookID>B5</BookID>
+		<BookName>Good Diet Good Health</BookName>
+	</row>
+	<row>
+		<CatID>C3</CatID>
+		<CatName>Health</CatName>
+		<BookID>B6</BookID>
+		<BookName>Healthy Lifestyle</BookName>
+	</row>
+</MT_BOOK_FLAT>
